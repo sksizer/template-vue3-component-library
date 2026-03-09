@@ -1,0 +1,66 @@
+{
+  "name": "vue3-component-library-template",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.28.2",
+  "author": "Your name <yourmail@mail.com> (https://github.com/[USERNAME])",
+  "description": "Your package description",
+  "contributors": [
+    {
+      "name": "Your name",
+      "email": "yourmail@mail.com"
+    }
+  ],
+  "keywords": [
+    "some",
+    "keywords",
+    "here"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/[USERNAME]/vue3-component-library-template.git"
+  },
+  "homepage": "https://[USERNAME].github.io/vue3-component-library-template/",
+  "bugs": {
+    "url": "https://github.com/[USERNAME]/vue3-component-library-template/issues"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @vue3-lib/playground dev",
+    "build": "pnpm --filter @vue3-lib/core build",
+    "build:lib": "pnpm --filter @vue3-lib/core build:lib",
+    "test": "pnpm --filter @vue3-lib/core test",
+    "test:watch": "pnpm --filter @vue3-lib/core test:watch",
+    "test:coverage": "pnpm --filter @vue3-lib/core test:coverage",
+    "docs:dev": "pnpm --filter @vue3-lib/docs dev",
+    "docs:build": "pnpm --filter @vue3-lib/docs build",
+    "docs:preview": "pnpm --filter @vue3-lib/docs preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build --output-dir ./storybook-static",
+    "build:pages": "pnpm docs:build && pnpm build:live-demo && pnpm build-storybook",
+    "build:live-demo": "pnpm --filter @vue3-lib/playground build",
+    "changeset": "changeset",
+    "clean": "pnpm -r exec rm -rf dist node_modules",
+    "setup": "tsx scripts/setup.ts"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.8",
+    "@inquirer/prompts": "^8.2.0",
+    "@storybook/addon-docs": "^10.2.1",
+    "@storybook/testing-library": "^0.2.2",
+    "@storybook/vue3": "^10.2.1",
+    "@storybook/vue3-vite": "^10.2.1",
+    "@types/node": "^22",
+    "@types/validate-npm-package-name": "^4.0.2",
+    "@vitejs/plugin-vue": "^6",
+    "picocolors": "^1.1.1",
+    "react": "^18",
+    "react-dom": "^18",
+    "storybook": "^10.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "validate-npm-package-name": "^7.0.2",
+    "vite": "^7",
+    "vue": "^3.5.27"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "@vue3-lib/core",
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./Button": {
+      "types": "./dist/components/Button/Button.vue.d.ts",
+      "import": "./dist/components/Button.js",
+      "require": "./dist/components/Button.cjs"
+    },
+    "./Header": {
+      "types": "./dist/components/Header/Header.vue.d.ts",
+      "import": "./dist/components/Header.js",
+      "require": "./dist/components/Header.cjs"
+    },
+    "./Page": {
+      "types": "./dist/components/Page/Page.vue.d.ts",
+      "import": "./dist/components/Page.js",
+      "require": "./dist/components/Page.cjs"
+    },
+    "./style.css": "./dist/core.css"
+  },
+  "types": "./dist/index.d.ts",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build --mode production",
+    "build:lib": "vite build --mode production",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "dependencies": {
+    "defu": "^6.1.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6",
+    "@vitest/coverage-v8": "^4",
+    "@vue/language-core": "^3.0.10",
+    "@vue/test-utils": "^2.4.6",
+    "happy-dom": "^20.4.0",
+    "typescript": "^5.9.3",
+    "unplugin-dts": "1.0.0-beta.6",
+    "vite": "^7",
+    "vitest": "^4",
+    "vue": "^3.5.27",
+    "vue-tsc": "^3"
+  }
+}
